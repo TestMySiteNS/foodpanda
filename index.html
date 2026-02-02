@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Foodpanda – Full Mobile App Prototype (10 Screens)</title>
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<style>
+*{box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+body{background:#f2f2f2;display:flex;flex-wrap:wrap;gap:30px;justify-content:center;padding:20px}
+.phone{width:360px;height:640px;background:#fff;border-radius:40px;border:2px solid #ddd;box-shadow:0 8px 20px rgba(0,0,0,.2);overflow:hidden;display:flex;flex-direction:column}
+.status{height:24px;background:#eee;display:flex;justify-content:space-between;align-items:center;padding:0 10px;font-size:12px}
+.header{height:50px;background:#e91e63;color:#fff;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:bold}
+form{flex:1;padding:20px;display:flex;flex-direction:column;gap:15px;overflow:auto}
+.field{display:flex;align-items:center;gap:10px;border:1px solid #ccc;border-radius:12px;padding:10px;background:#fafafa}
+.field input,.field textarea,select{border:none;outline:none;flex:1;background:transparent}
+button{background:#e91e63;color:#fff;border:none;padding:12px;border-radius:20px;font-weight:bold;cursor:pointer}
+.footer{height:50px;background:#eee;display:flex;justify-content:space-around;align-items:center}
+.footer i{font-size:18px;color:#888}
+</style>
+</head>
+<body>
+
+<!-- 1 Login -->
+<div class="phone"><div class="status"><span>9:41</span><span>📶 🔋</span></div><div class="header"><i class="fas fa-user"></i>Login</div><form><div class="field"><i class="fas fa-user"></i><input placeholder="Username"></div><div class="field"><i class="fas fa-lock"></i><input type="password" placeholder="Password"></div><button>Login</button></form><div class="footer"><i class="fas fa-home"></i><i class="fas fa-search"></i><i class="fas fa-user"></i></div></div>
+
+<!-- 2 Register -->
+<div class="phone"><div class="status"><span>9:41</span><span>📶 🔋</span></div><div class="header"><i class="fas fa-user-plus"></i>Register</div><form><div class="field"><i class="fas fa-user"></i><input placeholder="Name"></div><div class="field"><i class="fas fa-envelope"></i><input placeholder="Email"></div><div class="field"><i class="fas fa-lock"></i><input type="password" placeholder="Password"></div><button>Register</button></form><div class="footer"><i class="fas fa-home"></i><i class="fas fa-user"></i></div></div>
+
+<!-- 3 Search Food -->
+<div class="phone"><div class="status"><span>9:41</span><span>📶 🔋</span></div><div class="header"><i class="fas fa-search"></i>Search</div><form><div class="field"><i class="fas fa-search"></i><input placeholder="Search food or restaurant"></div><button>Search</button></form><div class="footer"><i class="fas fa-search"></i></div></div>
+
+<!-- 4 Restaurant -->
+<div class="phone"><div class="status"><span>9:41</span><span>📶 🔋</span></div><div class="header"><i class="fas fa-utensils"></i>Restaurant</div><form><p>Burger King</p><p>Pizza Hut</p><p>KFC</p><button>Select</button></form><div class="footer"><i class="fas fa-utensils"></i></div></div>
+
+<!-- 5 Cart -->
+<div class="phone"><div class="status"><span>9:41</span><span>📶 🔋</span></div><div class="header"><i class="fas fa-shopping-cart"></i>Cart</div><form><p>Burger x1</p><p>Total: $12</p><button>Checkout</button></form><div class="footer"><i class="fas fa-shopping-cart"></i></div></div>
+
+<!-- 6 Payment -->
+<div class="phone"><div class="status"><span>9:41</span><span>📶 🔋</span></div><div class="header"><i class="fas fa-credit-card"></i>Payment</div><form><select><option>Card</option><option>Cash</option></select><button>Pay Now</button></form><div class="footer"><i class="fas fa-credit-card"></i></div></div>
+
+<!-- 7 Address -->
+<div class="phone"><div class="status"><span>9:41</span><span>📶 🔋</span></div><div class="header"><i class="fas fa-map-marker-alt"></i>Address</div><form><div class="field"><input placeholder="Delivery Address"></div><button>Save</button></form><div class="footer"><i class="fas fa-map"></i></div></div>
+
+<!-- 8 Coupon -->
+<div class="phone"><div class="status"><span>9:41</span><span>📶 🔋</span></div><div class="header"><i class="fas fa-tag"></i>Coupon</div><form><div class="field"><input placeholder="Enter Code"></div><button>Apply</button></form><div class="footer"><i class="fas fa-tag"></i></div></div>
+
+<!-- 9 Feedback -->
+<div class="phone"><div class="status"><span>9:41</span><span>📶 🔋</span></div><div class="header"><i class="fas fa-star"></i>Feedback</div><form><textarea placeholder="Your feedback"></textarea><button>Submit</button></form><div class="footer"><i class="fas fa-star"></i></div></div>
+
+<!-- 10 Support -->
+<div class="phone"><div class="status"><span>9:41</span><span>📶 🔋</span></div><div class="header"><i class="fas fa-headset"></i>Support</div><form><textarea placeholder="Describe your issue"></textarea><button>Send</button></form><div class="footer"><i class="fas fa-headset"></i></div></div>
+
+<script>
+document.querySelectorAll('form').forEach(f=>{f.onsubmit=e=>{e.preventDefault();alert('Demo submission')}})
+</script>
+</body>
+</html>
